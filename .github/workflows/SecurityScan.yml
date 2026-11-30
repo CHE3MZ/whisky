@@ -31,7 +31,7 @@ jobs:
 
       - name: TruffleHog (PR diff)
         if: github.event_name == 'pull_request'
-        uses: trufflesecurity/trufflehog@3bd2b5887eb0efb8fa18bfd1d296032924e4ffdc # v3.99.9
+        uses: trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71 # v3.100.1
         with:
           path: ./
           base: ${{ github.event.pull_request.base.sha }}
@@ -40,7 +40,7 @@ jobs:
 
       - name: TruffleHog (push)
         if: github.event_name == 'push'
-        uses: trufflesecurity/trufflehog@3bd2b5887eb0efb8fa18bfd1d296032924e4ffdc # v3.99.9
+        uses: trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71 # v3.100.1
         with:
           path: ./
           base: ${{ github.event.before }}
@@ -49,7 +49,7 @@ jobs:
 
       - name: TruffleHog (scheduled/manual)
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        uses: trufflesecurity/trufflehog@3bd2b5887eb0efb8fa18bfd1d296032924e4ffdc # v3.99.9
+        uses: trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71 # v3.100.1
         with:
           path: ./
           base: ""
