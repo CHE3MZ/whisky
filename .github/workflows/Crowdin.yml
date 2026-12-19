@@ -7,9 +7,6 @@ on:
       - 'Whisky/Localizable.xcstrings'
       - 'crowdin.yml'
       - '.github/workflows/Crowdin.yml'
-  schedule:
-    # Mondays at 06:00 UTC — pull any new translations into a PR
-    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 permissions:
